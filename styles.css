@@ -98,6 +98,17 @@ p{ margin:0 0 1em; }
 .nav-links .nav-cta:hover{ background:var(--blue); color:#fff; }
 @media (max-width:640px){
   .nav-links li:not(:last-child){ display:none; }
+  /* Songs and Casinos stay visible on phones */
+  .nav-links li.nav-m{ display:list-item; }
+  .nav-links{ gap:2px; }
+  .nav-links a{ padding:8px 7px; font-size:.9rem; }
+  .nav-links .nav-cta{ padding:8px 11px; }
+}
+@media (max-width:400px){
+  .nav-links a{ white-space:nowrap; padding:8px 5px; font-size:.86rem; }
+  .nav-links .nav-cta{ padding:8px 9px; }
+  .brand{ gap:6px; }
+  .brand-name{ font-size:.9rem; line-height:1.15; }
 }
 
 /* ---------------- buttons ---------------- */
@@ -400,3 +411,6 @@ a:hover .cover, .card:hover .cover{ transform:translateY(-4px); box-shadow:0 12p
 .songs-teaser-list b{ font-size:1.08rem; }
 .songs-teaser-list span{ color:var(--ink-3); font-size:.88rem; }
 .songs-teaser-list a::after{ content:"\25B6"; color:var(--orange); font-size:.8rem; margin-left:auto; }
+@media (max-width:340px){
+  .brand-name{ display:none; }
+}
